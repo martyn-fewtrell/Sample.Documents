@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Visual Studio / .NET
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Aa]rtifacts/
+
+# Generated files
+*.log
+*.lock.json
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Node
+node_modules/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# VS Code
+.vscode/
+
+# Azure
+.azure/*
+!/.azure/*.md
+
+# Local tools
+Tools/
